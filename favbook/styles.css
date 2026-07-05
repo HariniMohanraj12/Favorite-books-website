@@ -1,0 +1,115 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+header {
+    background-color: #4b0082;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+nav {
+    background-color: #6a0dad;
+    text-align: center;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+.hero {
+    text-align: center;
+    padding: 40px;
+    background-color: #e8dff5;
+}
+.section-title {
+    text-align: center;
+    color: #4b0082;
+    margin-top: 30px;
+}
+.books-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+.book-card {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 2px 8px gray;
+}
+.book-card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.book-card h3 {
+    text-align: center;
+}
+.book-card p {
+    padding: 15px;
+    text-align: justify;
+}
+.video-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.video-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px gray;
+    width: 350px;
+}
+
+.video-card iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+}
+.contact {
+    text-align: center;
+    padding: 30px;
+}
+footer {
+    background-color: #4b0082;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+@media screen and (max-width: 768px) {
+    .books-container,
+    .video-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .book-card,
+    .video-card {
+        width: 85%;
+    }
+}
+@media screen and (max-width: 480px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+    .hero h2 {
+        font-size: 24px;
+    }
+    .book-card,
+    .video-card {
+        width: 95%;
+    }
+    .video-card iframe {
+        height: 180px;
+    }
+}
